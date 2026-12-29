@@ -210,7 +210,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
 
   <nav class="tabs" role="tablist" aria-label="切换账号">
     <button class="tab active" data-tab="today" role="tab">今日双号<small id="cntToday">待办</small></button>
-    <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>19 定时 · 排至 01/11</small></button>
+    <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>20 定时 · 排至 01/12</small></button>
     <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>8 定时 · 21 拟排</small></button>
   </nav>
 
@@ -231,7 +231,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
   <main id="content"></main>
 
   <footer>
-    数据同步自本地排期表（2026-12-29 16:25 核对）· 按钮仅复制文案，不会自动发布或置顶。<br>
+    数据同步自本地排期表（2026-12-30 00:09 核对）· 按钮仅复制文案，不会自动发布或置顶。<br>
     手机浏览器可点「添加到主屏幕」作为桌面快捷图标使用。
   </footer>
 </div>
@@ -241,7 +241,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
 const STORAGE_KEY = "douyin_schedule_checks_v1";
 
 const DATA = [
-  // ================= 冷场王小疯 (19 已定时，排至 2027-01-11 18:30) =================
+  // ================= 冷场王小疯 (20 条排期，排至 2027-01-12 18:30) =================
   {id:"xf-01", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-29", wd:"周二", time:"18:30", title:"午休暂停键", note:"今晚常规晚档",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"午休第一分钟叫我改表，改完正好到点上班，剩下五十九分钟我记账上了。你们午休被老板叫去干过最离谱的活是什么？"},
@@ -336,6 +336,11 @@ const DATA = [
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"花钱团建说公司是一家每人 AA 三百，那公司赚钱的时候全员 AA 分红也很合理吧？最后橘猫替全网打工人把收款码拍灭了！你们遇过最离谱的团建是什么？"},
       {label:"顺手接话模板", kind:"alt", text:"花钱找我 AA，分钱别忘我，这不就是老板说的公司是一家嘛。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-16", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-12", wd:"周二", time:"18:30", title:"降本增效 ✨📊", note:"晚间主档 · 全新会议室白板 · 砍老板工资 + 翻牌「老板除外」彩蛋",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"公司月度账单老板一个人占九成，砍一半立省五万、全员指标直接拉满！最后老板悄悄把牌子翻过去，背面写着“老板除外”我可都看见了。"},
+      {label:"顺手接话模板", kind:"alt", text:"小疯只是严格执行了老板定下的降本 50% 指标，没想到老板自己先破防了。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
 
   // ================= 满屿放映室 (3 已发布 + 8 已定时 + 21 拟排) =================
@@ -555,7 +560,7 @@ function renderFilters(){
   if (state.tab === "today") {
     opts = [["all","今明两日 & 近期"],["locked","仅已定时"],["draft","待确认/拟排"],["todo","未打卡首评"]];
   } else if (state.tab === "xiaofeng") {
-    opts = [["all","全部 · 19"],["locked","已定时 · 19"],["todo","未打卡"]];
+    opts = [["all","全部 · 20"],["locked","已定时 · 20"],["todo","未打卡"]];
   } else {
     opts = [["all","全部 · 32"],["locked","已定时 · 8"],["draft","后续拟排 · 21"],["published","已发布 · 3"],["todo","未打卡"]];
   }
@@ -607,7 +612,7 @@ function render(){
   document.documentElement.dataset.theme = state.tab;
   const titles = {
     today: ["双号排期总控台 · 北京时间", "今日双号排期与首评", "冷场王小疯（抖音）＋ 满屿放映室（抖音 / 小红书），按时间汇总两号待发与首评打卡。"],
-    xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "19 条已定时（排至 01/11 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
+    xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "20 条排期（排至 01/12 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
     manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 8 条已定时 + 21 条拟排。两平台均按晚间 20:30 安排。"]
   };
   const [ey, ti, de] = titles[state.tab];
