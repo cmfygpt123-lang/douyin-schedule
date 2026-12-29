@@ -210,7 +210,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
 
   <nav class="tabs" role="tablist" aria-label="切换账号">
     <button class="tab active" data-tab="today" role="tab">今日双号<small id="cntToday">待办</small></button>
-    <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>15 定时 · 4 备选</small></button>
+    <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>19 定时 · 排至 01/11</small></button>
     <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>8 定时 · 21 拟排</small></button>
   </nav>
 
@@ -231,7 +231,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
   <main id="content"></main>
 
   <footer>
-    数据同步自本地排期表（2026-12-29 核对）· 按钮仅复制文案，不会自动发布或置顶。<br>
+    数据同步自本地排期表（2026-12-29 16:25 核对）· 按钮仅复制文案，不会自动发布或置顶。<br>
     手机浏览器可点「添加到主屏幕」作为桌面快捷图标使用。
   </footer>
 </div>
@@ -241,7 +241,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
 const STORAGE_KEY = "douyin_schedule_checks_v1";
 
 const DATA = [
-  // ================= 冷场王小疯 (15 已定时 + 4 待确认) =================
+  // ================= 冷场王小疯 (19 已定时，排至 2027-01-11 18:30) =================
   {id:"xf-01", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-29", wd:"周二", time:"18:30", title:"午休暂停键", note:"今晚常规晚档",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"午休第一分钟叫我改表，改完正好到点上班，剩下五十九分钟我记账上了。你们午休被老板叫去干过最离谱的活是什么？"},
@@ -257,36 +257,30 @@ const DATA = [
       {label:"作者自置顶神评", kind:"main", text:"老板说公司里闲着的资源都得变现，我把老板挂闲鱼以后，她现在比谁都忙。你们公司谁最“闲置”？"},
       {label:"顺手接话模板", kind:"alt", text:"九九新，仅微瑕，带爱开会属性，包邮可刀。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d1", acct:"xiaofeng", acctName:"冷场王小疯", status:"draft", date:"2026-12-31", wd:"周四", time:"12:00", title:"明年一定涨 ✨", note:"待确认排期 · 跨年午间 · 现代工位 · 画饼不涨薪",
+  {id:"xf-d1", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-31", wd:"周四", time:"12:00", title:"明年一定涨 ✨", note:"跨年午间错峰 · 现代工位 · 画饼不涨薪",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板画的饼放一起已经能凑一桌年夜饭了，明年工作计划先给老板留个空白，等涨薪到账再填。"}
+      {label:"作者自置顶神评", kind:"main", text:"老板画的饼放一起已经能凑一桌年夜饭了，明年工作计划先给老板留个空白，等涨薪到账再填。"},
+      {label:"顺手接话模板", kind:"alt", text:"三年画饼 × ¥0 = ¥0，今年跨年主打一个按同等进度干活。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-04", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-31", wd:"周四", time:"18:30", title:"三年经验", note:"晚间主档",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"招应届生要三年经验，我把小学三年级当班长的履历都写上了，怎么老板反而不敢录了？你们见过最离谱的招聘要求是什么？"},
       {label:"顺手接话模板", kind:"alt", text:"严格按 JD 要求凑满年限，主打一个听话。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d2", acct:"xiaofeng", acctName:"冷场王小疯", status:"draft", date:"2027-01-01", wd:"周五", time:"12:00", title:"假期别关机 ✨🐱", note:"待确认排期 · 元旦午间 · 现代工位 · 橘猫拍翻待命牌",
+  {id:"xf-d2", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-01", wd:"周五", time:"12:00", title:"假期别关机 ✨🐱", note:"元旦午间错峰 · 现代工位 · 橘猫拍翻待命牌",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"放假前说“有急事随时找”，放假第一天早上七点就开始问昨天发过的文件在哪……最后那只橘猫替全网打工人出气了。"}
+      {label:"作者自置顶神评", kind:"main", text:"放假前说“有急事随时找”，放假第一天早上七点就开始问昨天发过的文件在哪……最后那只橘猫替全网打工人出气了。"},
+      {label:"顺手接话模板", kind:"alt", text:"随时能找到，工资按三倍！劳动法第四十四条小疯已经背熟了。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-05", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-01", wd:"周五", time:"18:30", title:"最满意的团建", note:"晚间主档",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"打工人最满意的团建只有一种：把团建预算直接折现发微信红包，然后原地解散。同意的举手！"},
       {label:"顺手接话模板", kind:"alt", text:"已收到大家投票，建议全网老板按此执行。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d3", acct:"xiaofeng", acctName:"冷场王小疯", status:"draft", date:"2027-01-02", wd:"周六", time:"12:00", title:"单休叫大小周 ✨🚪", note:"待确认排期（或 01/10 周日 18:30）· 全新打卡机门口 · 翻牌彩蛋",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"招人启事写着双休，入职改成大小周，干了一个月发现大周小周全单休——我周六来一小时叫“大小班”很合理吧？你们公司双休还是大小周？"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-06", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-02", wd:"周六", time:"18:30", title:"全是特急件", note:"晚间主档",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"全是特急，那就等于全都不急，我按先后顺序一个一个慢慢做，老板怎么急了？你们工位上堆了几个“特急”？"},
       {label:"顺手接话模板", kind:"alt", text:"全员 VIP 等于全员排队，没毛病。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d4", acct:"xiaofeng", acctName:"冷场王小疯", status:"draft", date:"2027-01-03", wd:"周日", time:"12:00", title:"自费团建 ✨☕🐱", note:"待确认排期（或 01/11 周一 18:30）· 全新茶水间 · 橘猫拍翻 AA 牌",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"占用周末还要员工自己掏三百 AA 团建，那不叫福利叫付费上班！最后橘猫那一爪子替所有打工人把收款码拍灭了。你们遇过最离谱的团建是什么？"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-07", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-03", wd:"周日", time:"18:30", title:"一键出图", note:"晚间主档",
     comments:[
@@ -332,6 +326,16 @@ const DATA = [
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"老板定规矩说十分钟内必须回复，结果我的调休单发了九分五十秒她还没签，悄悄把沙漏放倒的样子我可都看见了。"},
       {label:"顺手接话模板", kind:"alt", text:"还有十秒自动同意，建议老板下次别买机械沙漏。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-d3", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-10", wd:"周日", time:"18:30", title:"单休叫大小周 ✨🚪", note:"晚间主档 · 全新打卡机门口 · 大小日反杀 + 翻牌彩蛋",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"老板说大周六天小周五天轮着来叫大小周，我昨天大日八小时、今天小日一小时，十点准时打卡下班很合理吧？你们公司双休还是大小周？"},
+      {label:"顺手接话模板", kind:"alt", text:"老板最后悄悄把牌子翻过去藏起来，背面还印着招聘启事“双休”呢。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-d4", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-11", wd:"周一", time:"18:30", title:"自费团建 ✨☕🐱", note:"晚间主档 · 全新茶水间 · 利润 AA 分红 + 橘猫拍牌",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"花钱团建说公司是一家每人 AA 三百，那公司赚钱的时候全员 AA 分红也很合理吧？最后橘猫替全网打工人把收款码拍灭了！你们遇过最离谱的团建是什么？"},
+      {label:"顺手接话模板", kind:"alt", text:"花钱找我 AA，分钱别忘我，这不就是老板说的公司是一家嘛。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
 
   // ================= 满屿放映室 (3 已发布 + 8 已定时 + 21 拟排) =================
@@ -537,7 +541,7 @@ function renderFilters(){
   if (state.tab === "today") {
     opts = [["all","今明两日 & 近期"],["locked","仅已定时"],["draft","待确认/拟排"],["todo","未打卡首评"]];
   } else if (state.tab === "xiaofeng") {
-    opts = [["all","全部 · 19"],["locked","已定时 · 15"],["draft","待确认特辑 · 4"],["todo","未打卡"]];
+    opts = [["all","全部 · 19"],["locked","已定时 · 19"],["todo","未打卡"]];
   } else {
     opts = [["all","全部 · 32"],["locked","已定时 · 8"],["draft","后续拟排 · 21"],["published","已发布 · 3"],["todo","未打卡"]];
   }
@@ -589,7 +593,7 @@ function render(){
   document.documentElement.dataset.theme = state.tab;
   const titles = {
     today: ["双号排期总控台 · 北京时间", "今日双号排期与首评", "冷场王小疯（抖音）＋ 满屿放映室（抖音 / 小红书），按时间汇总两号待发与首评打卡。"],
-    xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "15 条已定时 + 4 条待确认新版特辑。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
+    xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "19 条已定时（排至 01/11 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
     manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 8 条已定时 + 21 条拟排。两平台均按晚间 20:30 安排。"]
   };
   const [ey, ti, de] = titles[state.tab];
