@@ -211,7 +211,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
   <nav class="tabs" role="tablist" aria-label="切换账号">
     <button class="tab active" data-tab="today" role="tab">今日双号<small id="cntToday">待办</small></button>
     <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>20 定时 · 排至 01/12</small></button>
-    <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>8 定时 · 21 拟排</small></button>
+    <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>10 定时 · 19 拟排</small></button>
   </nav>
 
   <div id="spotlight"></div>
@@ -348,7 +348,7 @@ const DATA = [
       {label:"顺手接话模板", kind:"alt", text:"试岗不发钱，仲裁见一面。免费试用版带水印属于行业基本操作。"}
     ], checks:[{key:"sched", label:"12/30 18:30后草稿转定时"},{key:"pin", label:"神评已置顶"}]},
 
-  // ================= 满屿放映室 (3 已发布 + 8 已定时 + 21 拟排) =================
+  // ================= 满屿放映室 (3 已发布 + 10 已定时 + 19 拟排) =================
   {id:"my-p1", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-26", wd:"周六", time:"22:47", title:"03 · 火花灭了", note:"小满视角｜抖音 12/26 22:47 · 小红书 12/27 12:30 补发", comments:[], checks:[]},
   {id:"my-p2", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-27", wd:"周日", time:"20:30", title:"01 · 共享相册", note:"小满视角｜双平台已发布 · 刚删光合照，前任又往相册传了137张", comments:[], checks:[]},
   {id:"my-p3", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-28", wd:"周一", time:"20:30", title:"02 · 有钱以后", note:"阿屿视角｜双平台已发布 · 结账时店员问送几岁小孩，我愣了很久", comments:[], checks:[]},
@@ -408,17 +408,17 @@ const DATA = [
       {label:"小红书首评", kind:"xhs", text:"异地的时候，有人隔着屏幕陪你吃饭，有人把你家地址背得比自己的还熟。你们有什么隔着很远也没断过的小习惯？想把它留作纪念，可以看看主页。"}
     ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
 
-  // 满屿拟排（前4集有首评草稿）
-  {id:"my-d01", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-06", wd:"周三", time:"20:30", title:"婚礼上，她捧着花走过了我", note:"阿屿 · 爱情 · 婚礼 · 新娘捧花（拟排草稿，未提交）",
-    comments:[
-      {label:"抖音首评", kind:"main", text:"如果能偷偷给家里人安排一个婚礼惊喜，你想安排什么？"},
-      {label:"小红书首评", kind:"xhs", text:"你们的婚礼里，想给谁留一个特别的镜头？小满和阿屿也在替大家演真实故事，想把那一幕留在婚礼上的话，可以看看主页。"}
-    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
-  {id:"my-d02", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-07", wd:"周四", time:"20:30", title:"08 · 第138张", note:"小满 · 爱情 · 复合续篇 · 星形补丁（拟排草稿，未提交）",
+  {id:"my-d02", acct:"manyu", acctName:"满屿放映室", status:"locked", date:"2027-01-06", wd:"周三", time:"20:30", title:"08 · 第138张", note:"小满视角｜抖音 & 小红书 20:30 ·《共享相册》续篇 · 窗帘上的星形补丁",
     comments:[
       {label:"抖音首评", kind:"main", text:"只拍一扇窗，你也能一眼认出那是谁家吗？"},
-      {label:"小红书首评", kind:"xhs", text:"如果婚礼开场只能用一张照片，你会挑哪一张？小满和阿屿也在替大家演真实故事，想把那天留在婚礼或纪念日里，可以看看主页。"}
+      {label:"小红书首评", kind:"xhs", text:"你们的合照前一张，拍到了什么？小满和阿屿也在替大家演真实故事。想画进下一集，或留在婚礼、纪念日里的小细节，可以看看主页简介。"}
     ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
+  {id:"my-d01", acct:"manyu", acctName:"满屿放映室", status:"locked", date:"2027-01-07", wd:"周四", time:"20:30", title:"15 · 迟到了五十年的捧花", note:"阿屿视角｜抖音 & 小红书 20:30 · 婚礼上，新娘绕过了我，走向最后一排",
+    comments:[
+      {label:"抖音首评", kind:"main", text:"翻过家里的老相册吗？你还记得奶奶年轻时梳什么发型吗？"},
+      {label:"小红书首评", kind:"xhs", text:"翻老相册时，我才发现自己没见过奶奶二十岁的样子。你们家那本相册里，哪张照片最舍不得翻过去呀？"}
+    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
+  // 满屿拟排（前2集有首评草稿）
   {id:"my-d03", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-08", wd:"周五", time:"20:30", title:"爸把理发店最后一个号留给了谁", note:"阿屿 · 亲情 · 父子 · 老式理发围布（拟排草稿，未提交）",
     comments:[
       {label:"抖音首评", kind:"main", text:"你爸妈干活时最常说的那句话，你能学出来吗？"},
@@ -567,7 +567,7 @@ function renderFilters(){
   } else if (state.tab === "xiaofeng") {
     opts = [["all","全部 · 20"],["locked","已定时 · 20"],["todo","未打卡"]];
   } else {
-    opts = [["all","全部 · 32"],["locked","已定时 · 8"],["draft","后续拟排 · 21"],["published","已发布 · 3"],["todo","未打卡"]];
+    opts = [["all","全部 · 32"],["locked","已定时 · 10"],["draft","后续拟排 · 19"],["published","已发布 · 3"],["todo","未打卡"]];
   }
   if (!opts.some(o => o[0] === state.filter)) state.filter = "all";
   bar.innerHTML = opts.map(([k,lbl]) => `<button class="chip ${state.filter===k?"active":""}" data-f="${k}">${lbl}</button>`).join("");
@@ -618,7 +618,7 @@ function render(){
   const titles = {
     today: ["双号排期总控台 · 北京时间", "今日双号排期与首评", "冷场王小疯（抖音）＋ 满屿放映室（抖音 / 小红书），按时间汇总两号待发与首评打卡。"],
     xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "20 条排期（排至 01/12 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
-    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 8 条已定时 + 21 条拟排。两平台均按晚间 20:30 安排。"]
+    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 10 条已定时 + 19 条拟排。两平台均按晚间 20:30 安排。"]
   };
   const [ey, ti, de] = titles[state.tab];
   document.getElementById("heroEyebrow").textContent = ey;
