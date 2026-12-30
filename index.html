@@ -211,7 +211,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
   <nav class="tabs" role="tablist" aria-label="切换账号">
     <button class="tab active" data-tab="today" role="tab">今日双号<small id="cntToday">待办</small></button>
     <button class="tab" data-tab="xiaofeng" role="tab">冷场王小疯<small>20 定时 · 排至 01/12</small></button>
-    <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>10 定时 · 18 拟排</small></button>
+    <button class="tab" data-tab="manyu" role="tab">满屿放映室<small>10 定时 · 22 拟排</small></button>
   </nav>
 
   <div id="spotlight"></div>
@@ -353,7 +353,7 @@ const DATA = [
       {label:"顺手接话模板", kind:"alt", text:"老板替我干，工资咱对换。岗位互换讲究的就是一个公平。"}
     ], checks:[{key:"sched", label:"12/31 18:30后上传定时"},{key:"pin", label:"神评已置顶"}]},
 
-  // ================= 满屿放映室 (3 已发布 + 10 已定时 + 18 拟排) =================
+  // ================= 满屿放映室 (3 已发布 + 10 已定时 + 22 拟排) =================
   {id:"my-p1", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-26", wd:"周六", time:"22:47", title:"03 · 火花灭了", note:"小满视角｜抖音 12/26 22:47 · 小红书 12/27 12:30 补发", comments:[], checks:[]},
   {id:"my-p2", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-27", wd:"周日", time:"20:30", title:"01 · 共享相册", note:"小满视角｜双平台已发布 · 刚删光合照，前任又往相册传了137张", comments:[], checks:[]},
   {id:"my-p3", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-28", wd:"周一", time:"20:30", title:"02 · 有钱以后", note:"阿屿视角｜双平台已发布 · 结账时店员问送几岁小孩，我愣了很久", comments:[], checks:[]},
@@ -423,11 +423,11 @@ const DATA = [
       {label:"抖音首评", kind:"main", text:"翻过家里的老相册吗？你还记得奶奶年轻时梳什么发型吗？"},
       {label:"小红书首评", kind:"xhs", text:"翻老相册时，我才发现自己没见过奶奶二十岁的样子。你们家那本相册里，哪张照片最舍不得翻过去呀？"}
     ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
-  // 满屿拟排（首集有首评草稿）
-  {id:"my-d04", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-08", wd:"周五", time:"20:30", title:"最后一盒不要加热", note:"小满 · 爱情 · 异地 · 玻璃饭盒（拟排草稿，未提交）",
+  // 满屿拟排（双平台首评草稿）
+  {id:"my-d22", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-08", wd:"周五", time:"20:30", title:"这次，我没叫醒他", note:"小满 · 爱情 · 结束异地 · 沙发薄毯（拟排草稿，未提交）",
     comments:[
-      {label:"抖音首评", kind:"main", text:"异地见完面，临走前你会偷偷给对方留下什么？"},
-      {label:"小红书首评", kind:"xhs", text:"见面那天，你们第一顿想吃什么？小满和阿屿也在替大家演真实故事，想把重逢那天画成纪念日礼物，可以看看主页。"}
+      {label:"抖音首评", kind:"main", text:"异地那会儿，见面最后半小时，你们一般都在干嘛？"},
+      {label:"小红书首评", kind:"xhs", text:"以前连午觉都舍不得睡。你最想和他一起虚度一个怎样的下午？"}
     ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
 
   // 满屿后续拟排（17集）
@@ -447,7 +447,29 @@ const DATA = [
   {id:"my-d18", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-23", wd:"周六", time:"20:30", title:"他给全班都发了，除了我", note:"小满 · 爱情 · 表白 · 毕业纪念印章", comments:[], checks:[]},
   {id:"my-d19", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-24", wd:"周日", time:"20:30", title:"他叫我把露营装备全退了", note:"阿屿 · 友情 · 老友 · 露营帐篷", comments:[], checks:[]},
   {id:"my-d20", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-25", wd:"周一", time:"20:30", title:"他在宣誓前松开了我的手", note:"小满 · 爱情 · 婚礼 · 白色礼服手套", comments:[], checks:[]},
-  {id:"my-d21", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-26", wd:"周二", time:"20:30", title:"她把我的绿萝剪秃了", note:"阿屿 · 爱情 · 纪念日 · 园艺剪", comments:[], checks:[]}
+  {id:"my-d21", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-26", wd:"周二", time:"20:30", title:"她把我的绿萝剪秃了", note:"阿屿 · 爱情 · 纪念日 · 园艺剪", comments:[], checks:[]},
+
+  // 满屿新增拟排（双平台首评草稿）
+  {id:"my-d23", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-27", wd:"周三", time:"20:30", title:"我终于结束了异地恋", note:"小满 · 亲情 · 母女 · 折叠手机支架（拟排草稿，未提交）",
+    comments:[
+      {label:"抖音首评", kind:"main", text:"离开家以后，爸妈最常问你的那句话是什么？"},
+      {label:"小红书首评", kind:"xhs", text:"搬到新城市后，哪个瞬间突然想家了？我想听听你还没讲完的那一段。"}
+    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
+  {id:"my-d24", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-29", wd:"周五", time:"20:30", title:"我们第一次没看完一场电影", note:"阿屿 · 爱情 · 平常的明天 · 电视遥控器（拟排草稿，未提交）",
+    comments:[
+      {label:"抖音首评", kind:"main", text:"你俩一起看电影，谁总是先睡着？"},
+      {label:"小红书首评", kind:"xhs", text:"你们有没有一部看了好多晚才看完的电影？还记得片名吗？"}
+    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
+  {id:"my-d25", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-01-31", wd:"周日", time:"20:30", title:"他开始嫌我烦了", note:"小满 · 爱情 · 同居 · 吹风机（拟排草稿，未提交）",
+    comments:[
+      {label:"抖音首评", kind:"main", text:"家里突然安静下来，你最想听见谁弄出的动静？"},
+      {label:"小红书首评", kind:"xhs", text:"吹风机的声音、拖鞋蹭地的声音，你最熟悉他回家后的哪一种声音？"}
+    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
+  {id:"my-d26", acct:"manyu", acctName:"满屿放映室", status:"draft", date:"2027-02-03", wd:"周三", time:"20:30", title:"他给我办了一张年卡", note:"阿屿 · 爱情 · 同城约会 · 游乐园年卡（拟排草稿，未提交）",
+    comments:[
+      {label:"抖音首评", kind:"main", text:"下了班就能见面，你最想和她去哪儿？"},
+      {label:"小红书首评", kind:"xhs", text:"如果可以给两个人的约会办张年卡，你想选哪里？"}
+    ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]}
 ];
 
 let state = { tab:"today", filter:"all", q:"" };
@@ -567,7 +589,7 @@ function renderFilters(){
   } else if (state.tab === "xiaofeng") {
     opts = [["all","全部 · 20"],["locked","已定时 · 20"],["todo","未打卡"]];
   } else {
-    opts = [["all","全部 · 31"],["locked","已定时 · 10"],["draft","后续拟排 · 18"],["published","已发布 · 3"],["todo","未打卡"]];
+    opts = [["all","全部 · 35"],["locked","已定时 · 10"],["draft","后续拟排 · 22"],["published","已发布 · 3"],["todo","未打卡"]];
   }
   if (!opts.some(o => o[0] === state.filter)) state.filter = "all";
   bar.innerHTML = opts.map(([k,lbl]) => `<button class="chip ${state.filter===k?"active":""}" data-f="${k}">${lbl}</button>`).join("");
@@ -618,7 +640,7 @@ function render(){
   const titles = {
     today: ["双号排期总控台 · 北京时间", "今日双号排期与首评", "冷场王小疯（抖音）＋ 满屿放映室（抖音 / 小红书），按时间汇总两号待发与首评打卡。"],
     xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "20 条排期（排至 01/12 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
-    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 10 条已定时 + 18 条拟排。两平台均按晚间 20:30 安排。"]
+    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布 + 10 条已定时 + 22 条拟排。两平台均按晚间 20:30 安排。"]
   };
   const [ey, ti, de] = titles[state.tab];
   document.getElementById("heroEyebrow").textContent = ey;
