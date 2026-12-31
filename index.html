@@ -231,7 +231,7 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
   <main id="content"></main>
 
   <footer>
-    数据同步自本地排期表（2026-12-30 15:40 核对 · 新增 1/14《请假找替班》本地成片待定时）· 按钮仅复制文案，不会自动发布或置顶。<br>
+    数据同步自本地排期表（2026-12-31 13:30 核对 · 元旦双MiniMax提档 + 取消午间双发 + 0.5秒低门槛神评）· 按钮仅复制文案，不会自动发布或置顶。<br>
     手机浏览器可点「添加到主屏幕」作为桌面快捷图标使用。
   </footer>
 </div>
@@ -241,117 +241,117 @@ footer{margin-top:26px; text-align:center; font-size:12.5px; color:var(--muted)}
 const STORAGE_KEY = "douyin_schedule_checks_v1";
 
 const DATA = [
-  // ================= 冷场王小疯 (20 条排期，排至 2027-01-12 18:30) =================
-  {id:"xf-01", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-29", wd:"周二", time:"18:30", title:"午休暂停键", note:"今晚常规晚档",
+  // ================= 冷场王小疯 (元旦提档重组：12/31-01/13 每日 18:30 单更 + 4 条 01/14 缓冲位) =================
+  {id:"xf-01", acct:"xiaofeng", acctName:"冷场王小疯", status:"published", date:"2026-12-29", wd:"周二", time:"18:30", title:"午休暂停键", note:"已发布（9,591播 · 完播67.89%）",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"午休第一分钟叫我改表，改完正好到点上班，剩下五十九分钟我记账上了。你们午休被老板叫去干过最离谱的活是什么？"},
+      {label:"作者自置顶神评", kind:"main", text:"午休第一分钟叫我改表，改完正好到点上班，剩下五十九分钟我记账上了。你们午休被老板叫去干过最离谱的活是什么？点赞最高的一条下期直接画出来！"},
       {label:"顺手接话模板", kind:"alt", text:"收到，那五十九分钟已顺延到明天上午补休。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-02", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-30", wd:"周三", time:"12:00", title:"五分钟开完 ✨🐱", note:"明午错峰 · 橘猫补刀",
+  {id:"xf-02", acct:"xiaofeng", acctName:"冷场王小疯", status:"published", date:"2026-12-30", wd:"周三", time:"12:00", title:"五分钟开完 ✨🐱", note:"已发布（午间错峰 · 橘猫补刀）",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"老板口中的五分钟：第一页刚打开，太阳已经落山了。最后那只替我关电源的橘猫，才是公司唯一懂事的领导！想看小疯下期治哪类奇葩老板？点赞最高的一条直接画出来！"},
       {label:"顺手接话模板", kind:"alt", text:"全公司就橘猫敢按电源，我负责端好保温杯。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-03", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-30", wd:"周三", time:"18:30", title:"闲置老板", note:"晚间主档",
+  {id:"xf-03", acct:"xiaofeng", acctName:"冷场王小疯", status:"published", date:"2026-12-30", wd:"周三", time:"18:30", title:"闲置老板", note:"已发布（晚间主档）",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"老板说公司里闲着的资源都得变现，我把老板挂闲鱼以后，她现在比谁都忙。你们公司谁最“闲置”？"},
       {label:"顺手接话模板", kind:"alt", text:"九九新，仅微瑕，带爱开会属性，包邮可刀。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d1", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-31", wd:"周四", time:"12:00", title:"明年一定涨 ✨", note:"跨年午间错峰 · 现代工位 · 画饼不涨薪",
+  {id:"xf-d1", acct:"xiaofeng", acctName:"冷场王小疯", status:"published", date:"2026-12-31", wd:"周四", time:"12:00", title:"明年一定涨 ✨", note:"已发布（跨年午间 · 画饼不涨薪）",
     comments:[
       {label:"作者自置顶神评", kind:"main", text:"老板画的饼放一起已经能凑一桌年夜饭了，明年工作计划先给老板留个空白，等涨薪到账再填。你们老板今年画过最大的一张饼是什么？点赞最高的下期直接画！"},
       {label:"顺手接话模板", kind:"alt", text:"三年画饼 × ¥0 = ¥0，今年跨年主打一个按同等进度干活。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-04", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-31", wd:"周四", time:"18:30", title:"三年经验", note:"晚间主档",
+  {id:"xf-04", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2026-12-31", wd:"周四", time:"18:30", title:"三年经验", note:"今晚跨年晚档（已定时）",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"招应届生要三年经验，我把小学三年级当班长的履历都写上了，怎么老板反而不敢录了？你们见过最离谱的招聘要求是什么？"},
+      {label:"作者自置顶神评", kind:"main", text:"招应届生要三年经验，我把小学三年级当班长都写上了！遇过离谱招聘要求的扣 1，没遇过的扣 2！"},
       {label:"顺手接话模板", kind:"alt", text:"严格按 JD 要求凑满年限，主打一个听话。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-d2", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-01", wd:"周五", time:"12:00", title:"假期别关机 ✨🐱", note:"元旦午间错峰 · 现代工位 · 橘猫拍翻待命牌",
+  {id:"xf-17", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-01", wd:"周五", time:"18:30", title:"无薪试岗 ✨🐱🎙️", note:"元旦王炸晚档（已定时）· 首条双MiniMax 24.8s双反转 + 橘猫翻牌12333",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"放假前说“有急事随时找”，放假第一天早上七点就开始问昨天发过的文件在哪……最后那只橘猫替全网打工人出气了！还想看橘猫拍飞老板什么东西？评论区点单！"},
+      {label:"作者自置顶神评", kind:"main", text:"如果是你，敢把方案打满“免费试用版”水印发给老板吗？敢的扣 1，忍了的扣 2，我先扣个 1！"},
+      {label:"顺手接话模板", kind:"alt", text:"试岗不发钱，仲裁见一面。免费试用版带水印属于行业基本操作。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-18", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-02", wd:"周六", time:"18:30", title:"请假找替班 ✨🚪🎙️", note:"元旦连炸晚档（已定时）· 双MiniMax 26.8s双反转 + 打卡机门口 + 翻牌「请假秒批」",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"请假让老板亲自替班，顺手对调三天工资——支持小疯干得漂亮的扣 6，觉得老板太惨的扣 0！"},
+      {label:"顺手接话模板", kind:"alt", text:"老板替我干，工资咱对换。岗位互换讲究的就是一个公平。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-d2", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-03", wd:"周日", time:"18:30", title:"假期别关机 ✨🐱", note:"元旦收假晚档（原01/01午间提正）· 现代工位 · 橘猫拍翻待命牌",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"放假第一天早上七点就被老板连发微信找文件……放假直接开免打扰的扣 1，秒回的扣 2！"},
       {label:"顺手接话模板", kind:"alt", text:"随时能找到，工资按三倍！劳动法第四十四条小疯已经背熟了。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-05", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-01", wd:"周五", time:"18:30", title:"最满意的团建", note:"晚间主档",
+  {id:"xf-08", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-04", wd:"周一", time:"18:30", title:"工资也迟到了 ✨", note:"节后开工晚档（原01/04午间提正）· 顺叙升级版",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"打工人最满意的团建只有一种：把团建预算直接折现发微信红包，然后原地解散。同意的举手！"},
-      {label:"顺手接话模板", kind:"alt", text:"已收到大家投票，建议全网老板按此执行。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-06", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-02", wd:"周六", time:"18:30", title:"全是特急件", note:"晚间主档",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"全是特急，那就等于全都不急，我按先后顺序一个一个慢慢做，老板怎么急了？你们工位上堆了几个“特急”？"},
-      {label:"顺手接话模板", kind:"alt", text:"全员 VIP 等于全员排队，没毛病。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-07", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-03", wd:"周日", time:"18:30", title:"一键出图", note:"晚间主档",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板嘴里的“一键出图”：她负责动嘴一键，我负责熬夜按剩下的九百九十九键。设计师/运营进来抱团！"},
-      {label:"顺手接话模板", kind:"alt", text:"键盘都快敲冒烟了，老板还在问怎么还没一键。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-08", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-04", wd:"周一", time:"12:00", title:"工资也迟到了 ✨", note:"午间错峰 · 优化升级版",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"迟到一分钟扣十块，工资晚发一整天按 1,440 分钟算刚好一万四千四——老板藏红印章的速度比发工资快多了。"},
+      {label:"作者自置顶神评", kind:"main", text:"员工迟到一分钟扣十块，老板晚发工资一天该不该按分钟倒赔？该赔的扣 1，算了的扣 2！"},
       {label:"顺手接话模板", kind:"alt", text:"规矩是老板亲手盖章定的，咱只是帮她验算一下。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-09", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-04", wd:"周一", time:"18:30", title:"离职交接", note:"晚间主档",
+  {id:"xf-10", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-05", wd:"周二", time:"18:30", title:"自带电费 ✨", note:"晚间主档（原01/05午间提正）· 顺叙升级版",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"入职时说给我配个团队，离职交接那天我才发现，原来我一个人干了四个人的活。你们离职时几个人接你的班？"},
-      {label:"顺手接话模板", kind:"alt", text:"一个人干一个部门，走的时候才发现自己这么值钱。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-10", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-05", wd:"周二", time:"12:00", title:"自带电费 ✨", note:"午间错峰 · 优化升级版",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"工位充个手机说我薅公司电费，昨晚在家开电脑加班到凌晨两点半的 18 度半电费，老板怎么突然不说话了？"},
+      {label:"作者自置顶神评", kind:"main", text:"工位充手机扣电费，在家开电脑加班的电费该不该报销？支持的扣 1！"},
       {label:"顺手接话模板", kind:"alt", text:"充手机要钱，跑电脑谁结？小疯已经算好单价了。"}
-    ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-11", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-05", wd:"周二", time:"18:30", title:"四选一", note:"晚间主档",
-    comments:[
-      {label:"作者自置顶神评", kind:"main", text:"折腾三天改了四版，老板最后选了第一版，还要夸一句“还是这版有灵魂”。你改过最多的一稿是第几版？"},
-      {label:"顺手接话模板", kind:"alt", text:"永远绕不开的宿命：最终版_终极版_还是用第一版。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-12", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-06", wd:"周三", time:"18:30", title:"弹性工作制", note:"晚间主档",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板口中的弹性工作制：上班一分钟不能弹，下班往死里弹。这次小疯按双向弹性来，怎么老板不乐意了？"},
+      {label:"作者自置顶神评", kind:"main", text:"老板口中的弹性工作制：上班一分钟不能弹，下班往死里弹。你们公司是不是也这样？是的扣 1！"},
       {label:"顺手接话模板", kind:"alt", text:"物理课学过，弹簧都是双向的，不能只往加班这边拉。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-13", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-07", wd:"周四", time:"18:30", title:"狼性文化", note:"晚间主档",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板天天讲狼性文化，结果工资按羊的标准发，连草都不够吃。你们公司最爱挂嘴边的画饼黑话是什么？"},
+      {label:"作者自置顶神评", kind:"main", text:"天天讲狼性文化，工资按羊的标准发。你们公司爱画饼的扣 1，实在发钱的扣 2！"},
       {label:"顺手接话模板", kind:"alt", text:"想让团队有狼性，得先给肉吃，不能只喂 PPT。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-14", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-08", wd:"周五", time:"18:30", title:"年轻人别太计较", note:"晚间主档",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"少发两百块让我别太计较，既然两百不算钱，老板顺手补给我岂不是更显格局？你听过最气人的“别计较”是哪句？"},
+      {label:"作者自置顶神评", kind:"main", text:"少发两百块让我别太计较，既然不算钱老板顺手补给我岂不更有格局？同意的扣 1！"},
       {label:"顺手接话模板", kind:"alt", text:"只要谈到钱，老板就开始聊格局；谈到加班，老板就开始讲规矩。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-15", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-09", wd:"周六", time:"18:30", title:"十分钟前交 ✨", note:"晚间主档 · 优化升级版",
+  {id:"xf-15", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-09", wd:"周六", time:"18:30", title:"十分钟前交 ✨", note:"晚间主档 · 沙漏倒计时翻牌",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板定规矩说十分钟内必须回复，结果我的调休单发了九分五十秒她还没签，悄悄把沙漏放倒的样子我可都看见了。"},
+      {label:"作者自置顶神评", kind:"main", text:"老板定规矩十分钟内必须回复，结果调休单发了九分五十秒她悄悄把沙漏放倒了……看到沙漏彩蛋的扣 6！"},
       {label:"顺手接话模板", kind:"alt", text:"还有十秒自动同意，建议老板下次别买机械沙漏。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-d3", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-10", wd:"周日", time:"18:30", title:"单休叫大小周 ✨🚪", note:"晚间主档 · 全新打卡机门口 · 大小日反杀 + 翻牌彩蛋",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板说大周六天小周五天轮着来叫大小周，我昨天大日八小时、今天小日一小时，十点准时打卡下班很合理吧？你们公司双休还是大小周？"},
+      {label:"作者自置顶神评", kind:"main", text:"大周六天小周五天叫大小周，那昨天大日八小时、今天小日一小时合理吗？双休的扣 1，大小周的扣 2，单休扣 3！"},
       {label:"顺手接话模板", kind:"alt", text:"老板最后悄悄把牌子翻过去藏起来，背面还印着招聘启事“双休”呢。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-d4", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-11", wd:"周一", time:"18:30", title:"自费团建 ✨☕🐱", note:"晚间主档 · 全新茶水间 · 利润 AA 分红 + 橘猫拍牌",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"花钱团建说公司是一家每人 AA 三百，那公司赚钱的时候全员 AA 分红也很合理吧？最后橘猫替全网打工人把收款码拍灭了！你们遇过最离谱的团建是什么？"},
+      {label:"作者自置顶神评", kind:"main", text:"花钱团建每人 AA 三百，那公司利润全员 AA 分红合理吗？支持利润 AA 的扣 1！想看橘猫下期拍飞老板什么直接评论！"},
       {label:"顺手接话模板", kind:"alt", text:"花钱找我 AA，分钱别忘我，这不就是老板说的公司是一家嘛。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
   {id:"xf-16", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-12", wd:"周二", time:"18:30", title:"降本增效 ✨📊", note:"晚间主档 · 全新会议室白板 · 砍老板工资 + 翻牌「老板除外」彩蛋",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"公司月度账单老板一个人占九成，砍一半立省五万、全员指标直接拉满！最后老板悄悄把牌子翻过去，背面写着“老板除外”我可都看见了。想看小疯下期治哪种职场双标？点赞最高直接画！"},
+      {label:"作者自置顶神评", kind:"main", text:"公司月度支出老板占九成，砍一半立省五万直接达标！看到最后翻牌“老板除外”的扣 6！想看小疯下期治哪种职场双标直接点单！"},
       {label:"顺手接话模板", kind:"alt", text:"小疯只是严格执行了老板定下的降本 50% 指标，没想到老板自己先破防了。"}
     ], checks:[{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-17", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-13", wd:"周三", time:"18:30", title:"无薪试岗 ✨🐱🎙️", note:"晚间主档 · 抖音草稿箱已存好（待 12/30 18:30 解锁14天上限后设定时）· 首条双MiniMax 24.8s双反转 + 橘猫翻牌12333",
+  {id:"xf-05", acct:"xiaofeng", acctName:"冷场王小疯", status:"locked", date:"2027-01-13", wd:"周三", time:"18:30", title:"最满意的团建", note:"晚间主档（原01/01晚档顺延至此）",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"无薪试岗本来就是白嫖，免费试用版带个水印很合理吧？最后橘猫把牌子拍翻露出12333，老板彻底没话说了！你们遇过最离谱的试用期套路是什么？点赞最高的一条下期直接画出来！"},
-      {label:"顺手接话模板", kind:"alt", text:"试岗不发钱，仲裁见一面。免费试用版带水印属于行业基本操作。"}
-    ], checks:[{key:"sched", label:"12/30 18:30后草稿转定时"},{key:"pin", label:"神评已置顶"}]},
-  {id:"xf-18", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-14", wd:"周四", time:"18:30", title:"请假找替班 ✨🚪🎙️", note:"晚间主档 · 本地成片已就绪（待 12/31 18:30 解锁14天上限后上传定时，勿覆盖1/13草稿）· 双MiniMax 26.8s双反转 + 翻牌「请假秒批」",
+      {label:"作者自置顶神评", kind:"main", text:"团建预算直接折现发红包然后原地解散——同意的扣 1，想爬山拉练的扣 2！"},
+      {label:"顺手接话模板", kind:"alt", text:"已收到大家投票，建议全网老板按此执行。"}
+    ], checks:[{key:"pin", label:"神评已置顶"}]},
+  {id:"xf-06", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-14", wd:"周四", time:"12:10", title:"全是特急件（缓冲位1）", note:"14天缓冲位（原01/02晚档 · 待01/14+解锁后顺延至18:30或替换）",
     comments:[
-      {label:"作者自置顶神评", kind:"main", text:"老板说替班必须比我更能干，全公司也就老板符合条件了吧？最后她悄悄把牌子翻成「请假秒批」我可都看见了！你们请假遇过最奇葩的理由是什么？点赞最高的一条下期直接画！"},
-      {label:"顺手接话模板", kind:"alt", text:"老板替我干，工资咱对换。岗位互换讲究的就是一个公平。"}
-    ], checks:[{key:"sched", label:"12/31 18:30后上传定时"},{key:"pin", label:"神评已置顶"}]},
+      {label:"作者自置顶神评", kind:"main", text:"全是特急就等于全都不急！工位上天天被催“马上要”的扣 1！"},
+      {label:"顺手接话模板", kind:"alt", text:"全员 VIP 等于全员排队，没毛病。"}
+    ], checks:[{key:"resched", label:"已移至独立18:30档或替换"}]},
+  {id:"xf-07", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-14", wd:"周四", time:"12:20", title:"一键出图（缓冲位2）", note:"14天缓冲位（原01/03晚档 · 待01/15解锁后顺延至18:30或替换）",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"老板负责动嘴“一键”，我负责熬夜按九百九十九键！设计师/运营扣 1 抱团！"},
+      {label:"顺手接话模板", kind:"alt", text:"键盘都快敲冒烟了，老板还在问怎么还没一键。"}
+    ], checks:[{key:"resched", label:"已移至独立18:30档或替换"}]},
+  {id:"xf-09", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-14", wd:"周四", time:"12:30", title:"离职交接（缓冲位3）", note:"14天缓冲位（原01/04晚档 · 待01/16解锁后顺延至18:30或替换）",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"入职说配个团队，离职才发现我一个人干了四个人的活！一人顶一部门的扣 1！"},
+      {label:"顺手接话模板", kind:"alt", text:"一个人干一个部门，走的时候才发现自己这么值钱。"}
+    ], checks:[{key:"resched", label:"已移至独立18:30档或替换"}]},
+  {id:"xf-11", acct:"xiaofeng", acctName:"冷场王小疯", status:"planned", date:"2027-01-14", wd:"周四", time:"12:40", title:"四选一（缓冲位4）", note:"14天缓冲位（原01/05晚档 · 待01/17解锁后顺延至18:30或替换）",
+    comments:[
+      {label:"作者自置顶神评", kind:"main", text:"改了四版最后老板选了第一版还说“有灵魂”……经历过的扣 1！"},
+      {label:"顺手接话模板", kind:"alt", text:"永远绕不开的宿命：最终版_终极版_还是用第一版。"}
+    ], checks:[{key:"resched", label:"已移至独立18:30档或替换"}]},
 
   // ================= 满屿放映室 (3 已发布 + 11 已定时 + 11 拟排) =================
   {id:"my-p1", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-26", wd:"周六", time:"22:47", title:"03 · 火花灭了", note:"小满视角｜抖音 12/26 22:47 · 小红书 12/27 12:30 补发", comments:[], checks:[]},
