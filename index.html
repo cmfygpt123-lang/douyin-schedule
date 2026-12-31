@@ -353,7 +353,7 @@ const DATA = [
       {label:"顺手接话模板", kind:"alt", text:"老板替我干，工资咱对换。岗位互换讲究的就是一个公平。"}
     ], checks:[{key:"sched", label:"12/31 18:30后上传定时"},{key:"pin", label:"神评已置顶"}]},
 
-  // ================= 满屿放映室 (3 已发布 + 11 已定时（含单平台） + 11 拟排) =================
+  // ================= 满屿放映室 (3 已发布 + 11 已定时 + 11 拟排) =================
   {id:"my-p1", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-26", wd:"周六", time:"22:47", title:"03 · 火花灭了", note:"小满视角｜抖音 12/26 22:47 · 小红书 12/27 12:30 补发", comments:[], checks:[]},
   {id:"my-p2", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-27", wd:"周日", time:"20:30", title:"01 · 共享相册", note:"小满视角｜双平台已发布 · 刚删光合照，前任又往相册传了137张", comments:[], checks:[]},
   {id:"my-p3", acct:"manyu", acctName:"满屿放映室", status:"published", date:"2026-12-28", wd:"周一", time:"20:30", title:"02 · 有钱以后", note:"阿屿视角｜双平台已发布 · 结账时店员问送几岁小孩，我愣了很久", comments:[], checks:[]},
@@ -423,7 +423,7 @@ const DATA = [
       {label:"抖音首评", kind:"main", text:"翻过家里的老相册吗？你还记得奶奶年轻时梳什么发型吗？"},
       {label:"小红书首评", kind:"xhs", text:"翻老相册时，我才发现自己没见过奶奶二十岁的样子。你们家那本相册里，哪张照片最舍不得翻过去呀？"}
     ], checks:[{key:"dy", label:"抖音首评已发"},{key:"xhs", label:"小红书首评已发"}]},
-  {id:"my-d22", acct:"manyu", acctName:"满屿放映室", status:"locked", date:"2027-01-08", wd:"周五", time:"20:30", title:"16 · 这次，我没叫醒他", badge:"抖音已定时", note:"小满视角｜抖音 20:30 已提交 · 异地两年，我最怕他睡着｜小红书待扫码验证，尚未定时",
+  {id:"my-d22", acct:"manyu", acctName:"满屿放映室", status:"locked", date:"2027-01-08", wd:"周五", time:"20:30", title:"16 · 这次，我没叫醒他", badge:"双平台已定时", note:"小满视角｜抖音《异地两年，我最怕他睡着》｜小红书《异地恋结束后，我们补了一场午觉》",
     comments:[
       {label:"抖音首评", kind:"main", text:"异地那会儿，见面最后半小时，你们一般都在干嘛？"},
       {label:"小红书首评", kind:"xhs", text:"以前连午觉都舍不得睡。你最想和他一起虚度一个怎样的下午？"}
@@ -655,7 +655,7 @@ function render(){
   const titles = {
     today: ["双号排期总控台 · 北京时间", "今日双号排期与首评", "冷场王小疯（抖音）＋ 满屿放映室（抖音 / 小红书），按时间汇总两号待发与首评打卡。"],
     xiaofeng: ["冷场王小疯 · 抖音号 33440662130", "冷场王小疯｜排期与神评", "20 条排期（排至 01/12 晚间）。上线 5 分钟内粘贴神评 → 长按置顶 → 自赞。"],
-    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布，11 条已定时，11 条拟排。1 月 8 日仅抖音已提交，小红书待验证。"]
+    manyu: ["满屿放映室 · 抖音 & 小红书", "满屿放映室｜双平台排期", "3 条已发布，11 条已定时，11 条拟排。1 月 8 日抖音和小红书均已定时至 20:30。"]
   };
   const [ey, ti, de] = titles[state.tab];
   document.getElementById("heroEyebrow").textContent = ey;
